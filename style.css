@@ -1,0 +1,103 @@
+body{
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+section{
+  height: 400px;
+  width: 400px;
+  background-color: white;
+  overflow: hidden;
+  border: solid 2px rgb(217, 217, 217);
+}
+.display{
+  height: 15%;
+  background-color: white;
+  margin-top: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+  font-size: 2.5rem;
+  text-align: right;
+  border: solid 2px rgb(216, 216, 216);
+}
+.buttons{
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+button{
+  height: 50px;
+  font-size: 1.5rem;
+  color: rgb(42, 42, 42);
+}
+.equal{
+  grid-row: span 3;
+  height: 100%;
+  background-color: blueviolet;
+  border: 0;
+  font-size: 1.5rem;
+  color: white;
+}
+
+@media (max-width: 1023px) {
+  section {
+    height: 350px;
+    width: 350px;
+  }
+  .display {
+    font-size: 2rem;
+  }
+  button {
+    height: 50px;
+    font-size: 1.2rem;
+  }
+  .equal {
+    font-size: 1.3rem;
+  }
+}
+
+/* Large Phones (480px – 767px) */
+@media (max-width: 767px) {
+  section {
+    height: 320px;
+    width: 320px;
+  }
+  .display {
+    font-size: 1.8rem;
+  }
+  button {
+    height: 45px;
+    font-size: 1.1rem;
+  }
+  .equal {
+    font-size: 1.2rem;
+  }
+}
+
+/* Small Phones (≤ 479px) */
+@media (max-width: 479px) {
+  section {
+    height: 90vh;   
+    width: 95vw;    
+  }
+  .display {
+    font-size: 1.5rem;
+    height: 12%;
+  }
+  .buttons {
+    gap: 8px;
+  }
+  button {
+    height: 40px;
+    font-size: 1rem;
+  }
+  .equal {
+    font-size: 1.1rem;
+  }
+}
